@@ -265,3 +265,4 @@
 2025-03-26 14:10:37 typo fix
 2025-04-29 14:01:05 fix null pointer
 2025-09-12 11:05:04 update schema migration
+2025-06-03 17:24:33 add helper function
